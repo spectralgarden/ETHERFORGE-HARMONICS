@@ -1,6 +1,6 @@
 
                            SPECTRAL GARDEN — ETHERFORGE HARMONICS
-========================================================================
+
 
 Hybrid Spectral Analysis • Harmonic Excitation • Additive Resynthesis
 Built with JUCE • VST3 
